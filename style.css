@@ -1,0 +1,239 @@
+:root {
+
+  --ig-pink: #E1306C;
+  --ig-purple: #C13584;
+  --ig-orange: #F56040;
+  --ig-yellow: #FCAF45;
+
+  
+  --ig-gradient: linear-gradient(
+    45deg,
+    #FCAF45,
+    #F56040,
+    #E1306C,
+    #C13584
+  );
+
+
+  --ig-black: #262626;
+  --ig-dark-gray: #8e8e8e;
+  --ig-light-gray: #dbdbdb;
+  --ig-white: #ffffff;
+  --ig-bg: #fafafa;
+}
+.login-form {
+  background: #fff;
+}
+
+.login-btn {
+  background: linear-gradient(45deg, #FCAF45, #F56040, #E1306C, #C13584);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.login-btn:hover {
+  opacity: 0.9;
+}
+
+form input {
+  border-radius: 10px !important;
+}
+.btn-gap {
+  margin-top: 10px;
+}
+body {
+  background: #fafafa;
+}
+
+.signup-form {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+
+.signup-btn {
+  background: linear-gradient(45deg, #FCAF45, #F56040, #E1306C, #C13584);
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.signup-btn:hover {
+  opacity: 0.9;
+}
+
+.form-control,
+.form-select {
+  border-radius: 10px;
+}
+:root {
+  --ig-gradient: linear-gradient(45deg, #FCAF45, #F56040, #E1306C, #C13584);
+  --ig-black: #262626;
+  --ig-white: #ffffff;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  background: var(--ig-white);
+  border-bottom: 1px solid #ddd;
+}
+
+
+.logo img {
+  height: 80px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: var(--ig-black);
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #E1306C;
+}
+
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  background: var(--ig-gradient);
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+body {
+  background: #fafafa;
+  font-family: Arial, sans-serif;
+}
+
+
+.card {
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  background: #fff;
+}
+
+
+.form-control {
+  border-radius: 12px;
+  padding: 10px;
+}
+
+
+.cardimg {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 2px solid transparent;
+}
+
+.cardimg:hover {
+  transform: scale(1.05);
+}
+
+
+.cardimg.active {
+  border: 2px solid #E1306C;
+}
+
+.start-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(45deg, #FCAF45, #F56040, #E1306C, #C13584);
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  opacity: 0.9;
+}
+
+
+.posts {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+.post-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.post-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+.post-card h5 {
+  font-weight: bold;
+}
+
+.post-card p {
+  color: #555;
+}
+.postify-btn {
+  border: none;
+  padding: 8px 16px;
+  margin: 5px;
+  border-radius: 8px;
+  font-weight: 500;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+
+.edit-btn {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+.edit-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+.delete-btn {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+.delete-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
